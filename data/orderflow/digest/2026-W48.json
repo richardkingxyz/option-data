@@ -1,0 +1,600 @@
+{
+ "week": "2026-W48",
+ "start": "2026-11-23",
+ "end": "2026-11-29",
+ "totals": {
+  "trades": 3291,
+  "premiumUsd": 263393064,
+  "byUnderlying": {
+   "BTC": {
+    "trades": 2607,
+    "premiumUsd": 240627580
+   },
+   "ETH": {
+    "trades": 505,
+    "premiumUsd": 21480968
+   },
+   "SOL": {
+    "trades": 179,
+    "premiumUsd": 1284515
+   }
+  },
+  "byVenue": {
+   "deribit": {
+    "trades": 2530,
+    "premiumUsd": 250571726
+   },
+   "derive": {
+    "trades": 761,
+    "premiumUsd": 12821338
+   }
+  }
+ },
+ "top10": [
+  {
+   "date": "2026-11-26",
+   "venue": "deribit",
+   "instrument": "BTC-27NOV26-68000-P",
+   "side": "sold",
+   "size": 500,
+   "premiumUsd": 3796029,
+   "notionalUsd": 30175115,
+   "iv": 0,
+   "moneynessPct": 12.68,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "deribit",
+   "instrument": "BTC-27NOV26-72000-P",
+   "side": "sold",
+   "size": 286,
+   "premiumUsd": 3322022,
+   "notionalUsd": 17266226,
+   "iv": 173.85,
+   "moneynessPct": 19.26,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "deribit",
+   "instrument": "BTC-27NOV26-75000-P",
+   "side": "sold",
+   "size": 209.2,
+   "premiumUsd": 3177829,
+   "notionalUsd": 12550667,
+   "iv": 212.41,
+   "moneynessPct": 25.01,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "deribit",
+   "instrument": "BTC-26MAR27-60000-C",
+   "side": "bought",
+   "size": 400,
+   "premiumUsd": 2910974,
+   "notionalUsd": 24339248,
+   "iv": 46.44,
+   "moneynessPct": -1.39,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "deribit",
+   "instrument": "BTC-27NOV26-65000-P",
+   "side": "sold",
+   "size": 575,
+   "premiumUsd": 2757728,
+   "notionalUsd": 34557989,
+   "iv": 0,
+   "moneynessPct": 8.15,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "deribit",
+   "instrument": "BTC-27NOV26-64000-P",
+   "side": "bought",
+   "size": 500,
+   "premiumUsd": 2582244,
+   "notionalUsd": 29545125,
+   "iv": 88.8,
+   "moneynessPct": 8.31,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "deribit",
+   "instrument": "BTC-27NOV26-64000-P",
+   "side": "bought",
+   "size": 500,
+   "premiumUsd": 2520397,
+   "notionalUsd": 29478325,
+   "iv": 47.67,
+   "moneynessPct": 8.55,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "deribit",
+   "instrument": "BTC-27NOV26-65000-P",
+   "side": "bought",
+   "size": 500,
+   "premiumUsd": 2302361,
+   "notionalUsd": 30175115,
+   "iv": 0,
+   "moneynessPct": 7.7,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "deribit",
+   "instrument": "BTC-27NOV26-64000-P",
+   "side": "bought",
+   "size": 500,
+   "premiumUsd": 2288865,
+   "notionalUsd": 29880750,
+   "iv": 75.97,
+   "moneynessPct": 7.09,
+   "block": true,
+   "rfq": false
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "deribit",
+   "instrument": "BTC-26MAR27-60000-P",
+   "side": "sold",
+   "size": 400,
+   "premiumUsd": 2212438,
+   "notionalUsd": 24339248,
+   "iv": 46.68,
+   "moneynessPct": -1.39,
+   "block": true,
+   "rfq": false
+  }
+ ],
+ "buckets": {
+  "BTC": {
+   "call_bought": {
+    "trades": 638,
+    "premiumUsd": 43365975
+   },
+   "call_sold": {
+    "trades": 560,
+    "premiumUsd": 35916186
+   },
+   "put_bought": {
+    "trades": 687,
+    "premiumUsd": 68535985
+   },
+   "put_sold": {
+    "trades": 722,
+    "premiumUsd": 92809434
+   }
+  },
+  "ETH": {
+   "call_bought": {
+    "trades": 108,
+    "premiumUsd": 3381077
+   },
+   "call_sold": {
+    "trades": 128,
+    "premiumUsd": 3680249
+   },
+   "put_bought": {
+    "trades": 125,
+    "premiumUsd": 5946464
+   },
+   "put_sold": {
+    "trades": 144,
+    "premiumUsd": 8473178
+   }
+  },
+  "SOL": {
+   "call_bought": {
+    "trades": 45,
+    "premiumUsd": 108682
+   },
+   "call_sold": {
+    "trades": 3,
+    "premiumUsd": 7781
+   },
+   "put_bought": {
+    "trades": 42,
+    "premiumUsd": 602074
+   },
+   "put_sold": {
+    "trades": 89,
+    "premiumUsd": 565978
+   }
+  }
+ },
+ "active": {
+  "BTC": {
+   "strikes": [
+    {
+     "key": "60000P",
+     "trades": 213,
+     "premiumUsd": 21505602
+    },
+    {
+     "key": "60000C",
+     "trades": 113,
+     "premiumUsd": 13241299
+    },
+    {
+     "key": "75000P",
+     "trades": 25,
+     "premiumUsd": 12427550
+    },
+    {
+     "key": "65000C",
+     "trades": 128,
+     "premiumUsd": 11922324
+    },
+    {
+     "key": "64000C",
+     "trades": 135,
+     "premiumUsd": 10931826
+    }
+   ],
+   "expiries": [
+    {
+     "key": "2026-11-27",
+     "trades": 478,
+     "premiumUsd": 81249816
+    },
+    {
+     "key": "2026-12-25",
+     "trades": 440,
+     "premiumUsd": 47541151
+    },
+    {
+     "key": "2027-03-26",
+     "trades": 231,
+     "premiumUsd": 38576649
+    },
+    {
+     "key": "2027-01-29",
+     "trades": 152,
+     "premiumUsd": 22754409
+    },
+    {
+     "key": "2026-12-04",
+     "trades": 343,
+     "premiumUsd": 15230100
+    }
+   ]
+  },
+  "ETH": {
+   "strikes": [
+    {
+     "key": "1700P",
+     "trades": 23,
+     "premiumUsd": 2374982
+    },
+    {
+     "key": "3500P",
+     "trades": 4,
+     "premiumUsd": 1499417
+    },
+    {
+     "key": "2400C",
+     "trades": 15,
+     "premiumUsd": 1317970
+    },
+    {
+     "key": "2100P",
+     "trades": 14,
+     "premiumUsd": 1260839
+    },
+    {
+     "key": "1600P",
+     "trades": 18,
+     "premiumUsd": 1218043
+    }
+   ],
+   "expiries": [
+    {
+     "key": "2026-12-25",
+     "trades": 106,
+     "premiumUsd": 4901053
+    },
+    {
+     "key": "2026-11-27",
+     "trades": 71,
+     "premiumUsd": 4390844
+    },
+    {
+     "key": "2026-12-04",
+     "trades": 57,
+     "premiumUsd": 3415747
+    },
+    {
+     "key": "2027-01-29",
+     "trades": 71,
+     "premiumUsd": 2671346
+    },
+    {
+     "key": "2027-03-26",
+     "trades": 37,
+     "premiumUsd": 2437833
+    }
+   ]
+  },
+  "SOL": {
+   "strikes": [
+    {
+     "key": "110P",
+     "trades": 7,
+     "premiumUsd": 432450
+    },
+    {
+     "key": "80P",
+     "trades": 13,
+     "premiumUsd": 201822
+    },
+    {
+     "key": "65P",
+     "trades": 4,
+     "premiumUsd": 74206
+    },
+    {
+     "key": "93P",
+     "trades": 5,
+     "premiumUsd": 43175
+    },
+    {
+     "key": "72C",
+     "trades": 13,
+     "premiumUsd": 36795
+    }
+   ],
+   "expiries": [
+    {
+     "key": "2026-12-25",
+     "trades": 63,
+     "premiumUsd": 788019
+    },
+    {
+     "key": "2027-03-26",
+     "trades": 78,
+     "premiumUsd": 264026
+    },
+    {
+     "key": "2026-11-27",
+     "trades": 18,
+     "premiumUsd": 122393
+    },
+    {
+     "key": "2026-12-11",
+     "trades": 5,
+     "premiumUsd": 79149
+    },
+    {
+     "key": "2026-12-04",
+     "trades": 8,
+     "premiumUsd": 19267
+    }
+   ]
+  }
+ },
+ "blocks": {
+  "trades": 1782,
+  "premiumUsd": 206477510,
+  "premiumSharePct": 78.4
+ },
+ "repeatWallets": [
+  {
+   "wallet": "0xaf…e92e",
+   "trades": 64,
+   "premiumUsd": 6634525
+  },
+  {
+   "wallet": "0xa0…E05c",
+   "trades": 269,
+   "premiumUsd": 2619216
+  },
+  {
+   "wallet": "0x8A…4661",
+   "trades": 12,
+   "premiumUsd": 638322
+  },
+  {
+   "wallet": "0xB2…23C6",
+   "trades": 33,
+   "premiumUsd": 537404
+  },
+  {
+   "wallet": "0x80…fADd",
+   "trades": 7,
+   "premiumUsd": 373813
+  },
+  {
+   "wallet": "0x26…9a80",
+   "trades": 9,
+   "premiumUsd": 242124
+  },
+  {
+   "wallet": "0x6C…0Efc",
+   "trades": 6,
+   "premiumUsd": 240450
+  },
+  {
+   "wallet": "0xE3…98D1",
+   "trades": 6,
+   "premiumUsd": 202721
+  },
+  {
+   "wallet": "0x5b…0C3D",
+   "trades": 10,
+   "premiumUsd": 132965
+  },
+  {
+   "wallet": "0x77…7467",
+   "trades": 6,
+   "premiumUsd": 116921
+  },
+  {
+   "wallet": "0x1f…d3a3",
+   "trades": 10,
+   "premiumUsd": 103416
+  },
+  {
+   "wallet": "0x35…D29D",
+   "trades": 3,
+   "premiumUsd": 82399
+  },
+  {
+   "wallet": "0x32…6a73",
+   "trades": 4,
+   "premiumUsd": 77403
+  },
+  {
+   "wallet": "0x53…5752",
+   "trades": 3,
+   "premiumUsd": 52967
+  },
+  {
+   "wallet": "0x54…3FDe",
+   "trades": 14,
+   "premiumUsd": 50842
+  },
+  {
+   "wallet": "0x30…caA2",
+   "trades": 10,
+   "premiumUsd": 50641
+  },
+  {
+   "wallet": "0x72…0b98",
+   "trades": 3,
+   "premiumUsd": 48779
+  },
+  {
+   "wallet": "0x85…6Cd7",
+   "trades": 9,
+   "premiumUsd": 47558
+  },
+  {
+   "wallet": "0x31…5e8D",
+   "trades": 10,
+   "premiumUsd": 41437
+  },
+  {
+   "wallet": "0xB8…0700",
+   "trades": 61,
+   "premiumUsd": 36093
+  },
+  {
+   "wallet": "0x4d…9dA2",
+   "trades": 11,
+   "premiumUsd": 29378
+  },
+  {
+   "wallet": "0xbD…42B8",
+   "trades": 13,
+   "premiumUsd": 15261
+  },
+  {
+   "wallet": "0x72…43E1",
+   "trades": 10,
+   "premiumUsd": 12159
+  },
+  {
+   "wallet": "0x4D…70F7",
+   "trades": 9,
+   "premiumUsd": 10471
+  },
+  {
+   "wallet": "0x61…DBD6",
+   "trades": 4,
+   "premiumUsd": 9895
+  },
+  {
+   "wallet": "0x4b…853a",
+   "trades": 3,
+   "premiumUsd": 9769
+  },
+  {
+   "wallet": "0xBB…db0a",
+   "trades": 3,
+   "premiumUsd": 9426
+  },
+  {
+   "wallet": "0x17…Fdc4",
+   "trades": 3,
+   "premiumUsd": 8019
+  },
+  {
+   "wallet": "0x8B…1733",
+   "trades": 5,
+   "premiumUsd": 7622
+  },
+  {
+   "wallet": "0xd5…0646",
+   "trades": 5,
+   "premiumUsd": 6972
+  },
+  {
+   "wallet": "0x70…7B03",
+   "trades": 29,
+   "premiumUsd": 6275
+  },
+  {
+   "wallet": "0x76…CB2D",
+   "trades": 18,
+   "premiumUsd": 5478
+  },
+  {
+   "wallet": "0x5D…73d0",
+   "trades": 3,
+   "premiumUsd": 4953
+  },
+  {
+   "wallet": "0x98…11F7",
+   "trades": 25,
+   "premiumUsd": 4834
+  },
+  {
+   "wallet": "0x8A…81A3",
+   "trades": 3,
+   "premiumUsd": 3595
+  },
+  {
+   "wallet": "0x4c…aFbC",
+   "trades": 5,
+   "premiumUsd": 3060
+  },
+  {
+   "wallet": "0xBF…1b1b",
+   "trades": 4,
+   "premiumUsd": 2429
+  },
+  {
+   "wallet": "0xfa…d4Ec",
+   "trades": 6,
+   "premiumUsd": 1482
+  },
+  {
+   "wallet": "0xa7…1106",
+   "trades": 6,
+   "premiumUsd": 750
+  },
+  {
+   "wallet": "0xE3…E1c0",
+   "trades": 6,
+   "premiumUsd": 238
+  }
+ ],
+ "disclaimer": "Market data and education only, not financial advice.",
+ "generated": "2026-11-30T08:51:00.212Z"
+}
